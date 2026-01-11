@@ -1,0 +1,5 @@
+streamlit
+openai
+zhipuai
+Pillow
+numpy
